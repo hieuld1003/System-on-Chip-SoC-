@@ -1,0 +1,29 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+--- B?t ??u mô ph?ng Testbench (T?c ?? nhanh) ---
+At time                    0: Kích ho?t Reset.
+Time=                   0 | SW=10 | LEDs: [D:15] [C:15] [B:15] [A:15]
+At time               100000: Nh? Reset. B?t ??u Effect 1 (Scroll)...
+Time=              100000 | SW=00 | LEDs: [D:15] [C:15] [B:15] [A:15]
+Time=             1105000 | SW=00 | LEDs: [D: 2] [C:15] [B:15] [A:15]
+Time=             2105000 | SW=00 | LEDs: [D: 2] [C: 5] [B:15] [A:15]
+Time=             3105000 | SW=00 | LEDs: [D:15] [C: 2] [B: 5] [A:15]
+Time=             4105000 | SW=00 | LEDs: [D:15] [C:15] [B: 2] [A: 5]
+Time=             5105000 | SW=00 | LEDs: [D:15] [C:15] [B:15] [A: 2]
+At time              6100000: Chuy?n sang Effect 2 (Bounce).
+Time=             6100000 | SW=01 | LEDs: [D: 2] [C: 5] [B:15] [A:15]
+Time=             7105000 | SW=01 | LEDs: [D:15] [C: 2] [B: 5] [A:15]
+Time=             8105000 | SW=01 | LEDs: [D:15] [C:15] [B: 2] [A: 5]
+Time=             9105000 | SW=01 | LEDs: [D:15] [C: 2] [B: 5] [A:15]
+Time=            10105000 | SW=01 | LEDs: [D: 2] [C: 5] [B:15] [A:15]
+Time=            11105000 | SW=01 | LEDs: [D:15] [C: 2] [B: 5] [A:15]
+Time=            12105000 | SW=01 | LEDs: [D:15] [C:15] [B: 2] [A: 5]
+Time=            13105000 | SW=01 | LEDs: [D:15] [C: 2] [B: 5] [A:15]
+At time             14100000: Ki?m tra Reset gi?a ch?ng (trong Mode 2).
+Time=            14100000 | SW=11 | LEDs: [D: 2] [C: 5] [B:15] [A:15]
+Time=            14200000 | SW=01 | LEDs: [D: 2] [C: 5] [B:15] [A:15]
+Time=            15205000 | SW=01 | LEDs: [D:15] [C: 2] [B: 5] [A:15]
+Time=            16205000 | SW=01 | LEDs: [D:15] [C:15] [B: 2] [A: 5]
+Time=            17205000 | SW=01 | LEDs: [D:15] [C: 2] [B: 5] [A:15]
+At time             18200000: Mô ph?ng hoàn t?t.
+$finish called at time : 18200 ns : File "D:/Download/Year_3/SoC/Lab/Lab1/ex_2/ex_2.srcs/sim_1/new/ex2_tb.v" Line 82

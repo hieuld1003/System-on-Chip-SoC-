@@ -1,0 +1,10 @@
+0.6
+2018.2
+Jun 14 2018
+20:41:02
+D:/Download/Year_3/SoC/Lab/Lab3/Lab3.sim/sim_1/behav/xsim/glbl.v,1529022455,verilog,,,,glbl,,,,,,,,
+D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sim_1/new/processor_tb.v,1765465778,verilog,,,,processor_tb,,,,,,,,
+D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v,1765465812,systemVerilog,,D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v,D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/divider_unsigned.v;D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v,DatapathSingleCycle;MemorySingleCycle;Processor;RegFile,,,,,,,,
+D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v,1765253254,systemVerilog,,D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/divider_unsigned.v,,cla;gp1;gp4;gp8,,,,,,,,
+D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/divider_unsigned.v,1764643266,systemVerilog,,,,divider_unsigned,,,,,,,,
+D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/new/divu_1iter.v,1764643281,verilog,,,,divu_1iter,,,,,,,,

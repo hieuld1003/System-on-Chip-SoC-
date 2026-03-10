@@ -1,0 +1,25 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+--- B?t ??u mô ph?ng Testbench (T?c ?? nhanh) ---
+Time=                   0 | Reset=1 | BTN=0000 | led=0011 | UART_TX=1
+At time               100000: Nh? Reset. LED = 0011
+Time=              100000 | Reset=0 | BTN=0000 | led=0011 | UART_TX=1
+At time              2100000: Ch? 2 ticks (Mode DEFAULT). LED = 0011
+At time              2100000: Nh?n BTN[1] (Shift Left).
+Time=             2105000 | Reset=0 | BTN=0010 | led=0011 | UART_TX=1
+Time=             2155000 | Reset=0 | BTN=0000 | led=0011 | UART_TX=1
+At time              6155000: Sau 4 ticks d?ch trái. LED = 0011
+At time              6155000: Nh?n BTN[2] (Shift Right).
+Time=             6155000 | Reset=0 | BTN=0100 | led=0011 | UART_TX=1
+Time=             6205000 | Reset=0 | BTN=0000 | led=0011 | UART_TX=1
+At time              9205000: Sau 3 ticks d?ch ph?i. LED = 0011
+At time              9205000: Nh?n BTN[3] (Pause).
+Time=             9205000 | Reset=0 | BTN=1000 | led=0011 | UART_TX=1
+Time=             9255000 | Reset=0 | BTN=0000 | led=0011 | UART_TX=1
+At time             12255000: Sau 3 ticks (Pause). LED = 0011
+At time             12255000: Nh?n BTN[0] (Mode Reset).
+Time=            12255000 | Reset=0 | BTN=0001 | led=0011 | UART_TX=1
+At time             12305000: Sau khi nh?n Reset. LED = 0011
+Time=            12305000 | Reset=0 | BTN=0000 | led=0011 | UART_TX=1
+At time             12405000: Mô ph?ng hoàn t?t.
+$finish called at time : 12405 ns : File "D:/Download/Year_3/SoC/Lab/Lab1/ex_3/ex_3.srcs/sim_1/new/ex3_tb.v" Line 96

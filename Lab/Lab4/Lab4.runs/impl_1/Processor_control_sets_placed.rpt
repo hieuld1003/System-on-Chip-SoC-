@@ -1,0 +1,100 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Thu Dec 11 13:43:26 2025
+| Host         : DESKTOP-U9O99AQ running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Processor_control_sets_placed.rpt
+| Design       : Processor
+| Device       : xc7z020
+--------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    35 |
+| Unused register locations in slices containing registers |     0 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      8 |            1 |
+|    16+ |           34 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              72 |           11 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |            1136 |          240 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            2048 |          411 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------+---------------------------+-------------------------------+------------------+----------------+
+|      Clock Signal     |       Enable Signal       |        Set/Reset Signal       | Slice Load Count | Bel Load Count |
++-----------------------+---------------------------+-------------------------------+------------------+----------------+
+|  clock_proc_IBUF_BUFG |                           | datapath/div_ticks[3]_i_1_n_0 |                1 |              8 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[10][0][0] | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[9][0][0]  | rst_IBUF                      |               20 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[22][0][0] | rst_IBUF                      |               13 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[16][0][0] | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[3][0][0]  | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[4][0][0]  | rst_IBUF                      |               16 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[5][0][0]  | rst_IBUF                      |               14 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[6][0][0]  | rst_IBUF                      |               17 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[7][0][0]  | rst_IBUF                      |               15 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[8][0][0]  | rst_IBUF                      |               25 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[13][0][0] | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[25][0][0] | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[11][0][0] | rst_IBUF                      |                9 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[26][0][0] | rst_IBUF                      |               13 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[18][0][0] | rst_IBUF                      |               10 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[15][0][0] | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | datapath/rf/E[0]          | rst_IBUF                      |               17 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[19][0][0] | rst_IBUF                      |                9 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[21][0][0] | rst_IBUF                      |               12 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[29][0][0] | rst_IBUF                      |               14 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[2][0][0]  | rst_IBUF                      |               13 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[20][0][0] | rst_IBUF                      |               14 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[23][0][0] | rst_IBUF                      |               10 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[1][0][0]  | rst_IBUF                      |               12 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[17][0][0] | rst_IBUF                      |               12 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[27][0][0] | rst_IBUF                      |               13 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[24][0][0] | rst_IBUF                      |                9 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[12][0][0] | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[14][0][0] | rst_IBUF                      |               12 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[30][0][0] | rst_IBUF                      |               11 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[31][0][0] | rst_IBUF                      |               12 |             64 |
+|  clock_proc_IBUF_BUFG | memory/regs_reg[28][0][0] | rst_IBUF                      |               12 |             64 |
+|  clock_proc_IBUF_BUFG |                           |                               |               22 |            144 |
+|  clock_proc_IBUF_BUFG |                           | rst_IBUF                      |              239 |           1128 |
++-----------------------+---------------------------+-------------------------------+------------------+----------------+
+
+

@@ -1,0 +1,1837 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Fri Dec 12 14:36:53 2025
+| Host         : DESKTOP-U9O99AQ running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -file Processor_timing_summary_routed.rpt -pb Processor_timing_summary_routed.pb -rpx Processor_timing_summary_routed.rpx -warn_on_violation
+| Design       : Processor
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  false
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock
+2. checking constant_clock
+3. checking pulse_width_clock
+4. checking unconstrained_internal_endpoints
+5. checking no_input_delay
+6. checking no_output_delay
+7. checking multiple_clock
+8. checking generated_clocks
+9. checking loops
+10. checking partial_input_delay
+11. checking partial_output_delay
+12. checking latch_loops
+
+1. checking no_clock
+--------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock
+--------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock
+-----------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints
+--------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay
+--------------------------
+ There is 1 input port with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay
+---------------------------
+ There is 1 port with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock
+--------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks
+----------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops
+-----------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay
+--------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay
+---------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops
+------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      0.918        0.000                      0                77410        0.155        0.000                      0                77410        8.750        0.000                       0                 10354  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock        Waveform(ns)       Period(ns)      Frequency(MHz)
+-----        ------------       ----------      --------------
+sys_clk_pin  {0.000 10.000}     20.000          50.000          
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+sys_clk_pin         0.918        0.000                      0                77410        0.155        0.000                      0                77410        8.750        0.000                       0                 10354  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  sys_clk_pin
+  To Clock:  sys_clk_pin
+
+Setup :            0  Failing Endpoints,  Worst Slack        0.918ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.155ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        8.750ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.918ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_rd_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][29]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk_pin rise@20.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        19.064ns  (logic 7.590ns (39.813%)  route 11.474ns (60.187%))
+  Logic Levels:           37  (CARRY4=25 LUT1=1 LUT2=1 LUT3=1 LUT4=2 LUT5=3 LUT6=4)
+  Clock Path Skew:        -0.057ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.480ns = ( 25.480 - 20.000 ) 
+    Source Clock Delay      (SCD):    5.978ns
+    Clock Pessimism Removal (CPR):    0.441ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.904     5.978    datapath/clk_IBUF_BUFG
+    SLICE_X67Y111        FDRE                                         r  datapath/ex_mem_rd_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y111        FDRE (Prop_fdre_C_Q)         0.419     6.397 r  datapath/ex_mem_rd_reg[4]/Q
+                         net (fo=4, routed)           1.000     7.396    datapath/div_mod/ex_mem_rd_reg[4][4]
+    SLICE_X66Y112        LUT6 (Prop_lut6_I1_O)        0.299     7.695 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7/O
+                         net (fo=2, routed)           0.833     8.529    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7_n_0
+    SLICE_X66Y113        LUT6 (Prop_lut6_I3_O)        0.124     8.653 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_2/O
+                         net (fo=66, routed)          0.807     9.460    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][0]_1
+    SLICE_X84Y116        LUT5 (Prop_lut5_I2_O)        0.124     9.584 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_1/O
+                         net (fo=34, routed)          0.628    10.212    datapath/div_mod_n_4
+    SLICE_X84Y120        LUT1 (Prop_lut1_I0_O)        0.124    10.336 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3/O
+                         net (fo=1, routed)           0.632    10.968    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3_n_0
+    SLICE_X81Y123        CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    11.548 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.548    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2_n_0
+    SLICE_X81Y124        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.662 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2/CO[3]
+                         net (fo=1, routed)           0.009    11.671    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2_n_0
+    SLICE_X81Y125        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.785 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.785    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2_n_0
+    SLICE_X81Y126        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.899 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.899    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2_n_0
+    SLICE_X81Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.013 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.013    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2_n_0
+    SLICE_X81Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.127 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.127    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2_n_0
+    SLICE_X81Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.241 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.241    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2_n_0
+    SLICE_X81Y130        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    12.463 f  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][31]_i_2/O[0]
+                         net (fo=1, routed)           0.961    13.424    datapath/div_mod/div_b0[28]
+    SLICE_X93Y129        LUT4 (Prop_lut4_I2_O)        0.299    13.723 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][29]_i_1/O
+                         net (fo=12, routed)          0.687    14.410    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][30]_0[28]
+    SLICE_X87Y128        LUT2 (Prop_lut2_I1_O)        0.124    14.534 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4/O
+                         net (fo=1, routed)           0.000    14.534    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4_n_0
+    SLICE_X87Y128        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398    14.932 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=203, routed)         0.791    15.722    datapath/div_mod/CO[0]
+    SLICE_X85Y127        LUT5 (Prop_lut5_I4_O)        0.124    15.846 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_10/O
+                         net (fo=9, routed)           0.203    16.049    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_0[0]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    16.173 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36/O
+                         net (fo=1, routed)           0.330    16.503    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    17.029 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    17.029    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X85Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.143 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    17.143    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X85Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.257 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    17.257    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X85Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.371 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=122, routed)         0.913    18.284    datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_quotient_reg[6][26]_datapath_div_mod_stage_gen_r_5_0[0]
+    SLICE_X85Y127        LUT4 (Prop_lut4_I3_O)        0.124    18.408 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_65/O
+                         net (fo=2, routed)           0.415    18.823    datapath/div_mod/p_116_out[2]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    18.947 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47/O
+                         net (fo=1, routed)           0.761    19.708    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47_n_0
+    SLICE_X87Y129        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    20.215 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28/CO[3]
+                         net (fo=1, routed)           0.000    20.215    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28_n_0
+    SLICE_X87Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.329 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    20.329    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X87Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.443 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    20.443    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X87Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.557 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=41, routed)          0.931    21.488    datapath/div_mod/p_121_out[0]
+    SLICE_X85Y132        LUT5 (Prop_lut5_I4_O)        0.124    21.612 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][1]_i_2/O
+                         net (fo=4, routed)           0.639    22.251    datapath/div_mod/p_120_out[0]
+    SLICE_X83Y129        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    22.758 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    22.758    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_i_2_n_0
+    SLICE_X83Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    22.872 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][7]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    22.872    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][7]_i_2_n_0
+    SLICE_X83Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    22.986 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][11]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    22.986    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][11]_i_2_n_0
+    SLICE_X83Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.100 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][15]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.100    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][15]_i_2_n_0
+    SLICE_X83Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.214 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][19]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.214    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][19]_i_2_n_0
+    SLICE_X83Y134        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.328 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][23]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.328    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][23]_i_2_n_0
+    SLICE_X83Y135        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.442 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][27]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.442    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][27]_i_2_n_0
+    SLICE_X83Y136        CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    23.776 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][30]_i_2/O[1]
+                         net (fo=1, routed)           0.935    24.711    datapath/div_mod/stage_gen[0].iter_gen[3].u_iter/o_remainder0[29]
+    SLICE_X84Y135        LUT3 (Prop_lut3_I0_O)        0.331    25.042 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][29]_i_1/O
+                         net (fo=1, routed)           0.000    25.042    datapath/div_mod/p_124_out[29]
+    SLICE_X84Y135        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     20.000    20.000 r  
+    H16                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    21.380 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    23.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    23.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.715    25.480    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X84Y135        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][29]/C
+                         clock pessimism              0.441    25.921    
+                         clock uncertainty           -0.035    25.885    
+    SLICE_X84Y135        FDRE (Setup_fdre_C_D)        0.075    25.960    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][29]
+  -------------------------------------------------------------------
+                         required time                         25.960    
+                         arrival time                         -25.042    
+  -------------------------------------------------------------------
+                         slack                                  0.918    
+
+Slack (MET) :             0.929ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_alu_res_reg[13]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            memory/mem_array_reg_4864_4991_1_1/DP.HIGH/WE
+                            (falling edge-triggered cell RAMD64E clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin fall@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        8.082ns  (logic 0.580ns (7.176%)  route 7.502ns (92.824%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        -0.425ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.290ns = ( 15.290 - 10.000 ) 
+    Source Clock Delay      (SCD):    6.039ns
+    Clock Pessimism Removal (CPR):    0.323ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.965     6.039    datapath/clk_IBUF_BUFG
+    SLICE_X103Y119       FDRE                                         r  datapath/ex_mem_alu_res_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X103Y119       FDRE (Prop_fdre_C_Q)         0.456     6.495 f  datapath/ex_mem_alu_res_reg[13]/Q
+                         net (fo=166, routed)         6.274    12.769    datapath/addr_to_dmem[11]
+    SLICE_X43Y64         LUT6 (Prop_lut6_I2_O)        0.124    12.893 r  datapath/mem_array_reg_4864_4991_0_0_i_1/O
+                         net (fo=32, routed)          1.228    14.121    memory/mem_array_reg_4864_4991_1_1/WE
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/DP.HIGH/WE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin fall edge)
+                                                     10.000    10.000 f  
+    H16                                               0.000    10.000 f  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    11.380 f  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    13.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.764 f  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.526    15.290    memory/mem_array_reg_4864_4991_1_1/WCLK
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/DP.HIGH/CLK  (IS_INVERTED)
+                         clock pessimism              0.323    15.613    
+                         clock uncertainty           -0.035    15.578    
+    SLICE_X30Y52         RAMD64E (Setup_ramd64e_CLK_WE)
+                                                     -0.528    15.050    memory/mem_array_reg_4864_4991_1_1/DP.HIGH
+  -------------------------------------------------------------------
+                         required time                         15.050    
+                         arrival time                         -14.121    
+  -------------------------------------------------------------------
+                         slack                                  0.929    
+
+Slack (MET) :             0.929ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_alu_res_reg[13]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            memory/mem_array_reg_4864_4991_1_1/DP.LOW/WE
+                            (falling edge-triggered cell RAMD64E clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin fall@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        8.082ns  (logic 0.580ns (7.176%)  route 7.502ns (92.824%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        -0.425ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.290ns = ( 15.290 - 10.000 ) 
+    Source Clock Delay      (SCD):    6.039ns
+    Clock Pessimism Removal (CPR):    0.323ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.965     6.039    datapath/clk_IBUF_BUFG
+    SLICE_X103Y119       FDRE                                         r  datapath/ex_mem_alu_res_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X103Y119       FDRE (Prop_fdre_C_Q)         0.456     6.495 f  datapath/ex_mem_alu_res_reg[13]/Q
+                         net (fo=166, routed)         6.274    12.769    datapath/addr_to_dmem[11]
+    SLICE_X43Y64         LUT6 (Prop_lut6_I2_O)        0.124    12.893 r  datapath/mem_array_reg_4864_4991_0_0_i_1/O
+                         net (fo=32, routed)          1.228    14.121    memory/mem_array_reg_4864_4991_1_1/WE
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/DP.LOW/WE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin fall edge)
+                                                     10.000    10.000 f  
+    H16                                               0.000    10.000 f  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    11.380 f  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    13.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.764 f  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.526    15.290    memory/mem_array_reg_4864_4991_1_1/WCLK
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/DP.LOW/CLK  (IS_INVERTED)
+                         clock pessimism              0.323    15.613    
+                         clock uncertainty           -0.035    15.578    
+    SLICE_X30Y52         RAMD64E (Setup_ramd64e_CLK_WE)
+                                                     -0.528    15.050    memory/mem_array_reg_4864_4991_1_1/DP.LOW
+  -------------------------------------------------------------------
+                         required time                         15.050    
+                         arrival time                         -14.121    
+  -------------------------------------------------------------------
+                         slack                                  0.929    
+
+Slack (MET) :             0.929ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_alu_res_reg[13]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            memory/mem_array_reg_4864_4991_1_1/SP.HIGH/WE
+                            (falling edge-triggered cell RAMD64E clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin fall@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        8.082ns  (logic 0.580ns (7.176%)  route 7.502ns (92.824%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        -0.425ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.290ns = ( 15.290 - 10.000 ) 
+    Source Clock Delay      (SCD):    6.039ns
+    Clock Pessimism Removal (CPR):    0.323ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.965     6.039    datapath/clk_IBUF_BUFG
+    SLICE_X103Y119       FDRE                                         r  datapath/ex_mem_alu_res_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X103Y119       FDRE (Prop_fdre_C_Q)         0.456     6.495 f  datapath/ex_mem_alu_res_reg[13]/Q
+                         net (fo=166, routed)         6.274    12.769    datapath/addr_to_dmem[11]
+    SLICE_X43Y64         LUT6 (Prop_lut6_I2_O)        0.124    12.893 r  datapath/mem_array_reg_4864_4991_0_0_i_1/O
+                         net (fo=32, routed)          1.228    14.121    memory/mem_array_reg_4864_4991_1_1/WE
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/SP.HIGH/WE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin fall edge)
+                                                     10.000    10.000 f  
+    H16                                               0.000    10.000 f  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    11.380 f  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    13.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.764 f  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.526    15.290    memory/mem_array_reg_4864_4991_1_1/WCLK
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/SP.HIGH/CLK  (IS_INVERTED)
+                         clock pessimism              0.323    15.613    
+                         clock uncertainty           -0.035    15.578    
+    SLICE_X30Y52         RAMD64E (Setup_ramd64e_CLK_WE)
+                                                     -0.528    15.050    memory/mem_array_reg_4864_4991_1_1/SP.HIGH
+  -------------------------------------------------------------------
+                         required time                         15.050    
+                         arrival time                         -14.121    
+  -------------------------------------------------------------------
+                         slack                                  0.929    
+
+Slack (MET) :             0.929ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_alu_res_reg[13]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            memory/mem_array_reg_4864_4991_1_1/SP.LOW/WE
+                            (falling edge-triggered cell RAMD64E clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin fall@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        8.082ns  (logic 0.580ns (7.176%)  route 7.502ns (92.824%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        -0.425ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.290ns = ( 15.290 - 10.000 ) 
+    Source Clock Delay      (SCD):    6.039ns
+    Clock Pessimism Removal (CPR):    0.323ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.965     6.039    datapath/clk_IBUF_BUFG
+    SLICE_X103Y119       FDRE                                         r  datapath/ex_mem_alu_res_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X103Y119       FDRE (Prop_fdre_C_Q)         0.456     6.495 f  datapath/ex_mem_alu_res_reg[13]/Q
+                         net (fo=166, routed)         6.274    12.769    datapath/addr_to_dmem[11]
+    SLICE_X43Y64         LUT6 (Prop_lut6_I2_O)        0.124    12.893 r  datapath/mem_array_reg_4864_4991_0_0_i_1/O
+                         net (fo=32, routed)          1.228    14.121    memory/mem_array_reg_4864_4991_1_1/WE
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/SP.LOW/WE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin fall edge)
+                                                     10.000    10.000 f  
+    H16                                               0.000    10.000 f  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    11.380 f  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    13.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.764 f  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.526    15.290    memory/mem_array_reg_4864_4991_1_1/WCLK
+    SLICE_X30Y52         RAMD64E                                      r  memory/mem_array_reg_4864_4991_1_1/SP.LOW/CLK  (IS_INVERTED)
+                         clock pessimism              0.323    15.613    
+                         clock uncertainty           -0.035    15.578    
+    SLICE_X30Y52         RAMD64E (Setup_ramd64e_CLK_WE)
+                                                     -0.528    15.050    memory/mem_array_reg_4864_4991_1_1/SP.LOW
+  -------------------------------------------------------------------
+                         required time                         15.050    
+                         arrival time                         -14.121    
+  -------------------------------------------------------------------
+                         slack                                  0.929    
+
+Slack (MET) :             0.956ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_rd_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][23]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk_pin rise@20.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        18.980ns  (logic 6.831ns (35.990%)  route 12.149ns (64.010%))
+  Logic Levels:           34  (CARRY4=21 LUT1=1 LUT2=1 LUT3=1 LUT4=2 LUT5=3 LUT6=5)
+  Clock Path Skew:        -0.059ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.478ns = ( 25.478 - 20.000 ) 
+    Source Clock Delay      (SCD):    5.978ns
+    Clock Pessimism Removal (CPR):    0.441ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.904     5.978    datapath/clk_IBUF_BUFG
+    SLICE_X67Y111        FDRE                                         r  datapath/ex_mem_rd_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y111        FDRE (Prop_fdre_C_Q)         0.419     6.397 r  datapath/ex_mem_rd_reg[4]/Q
+                         net (fo=4, routed)           1.000     7.396    datapath/div_mod/ex_mem_rd_reg[4][4]
+    SLICE_X66Y112        LUT6 (Prop_lut6_I1_O)        0.299     7.695 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7/O
+                         net (fo=2, routed)           0.833     8.529    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7_n_0
+    SLICE_X66Y113        LUT6 (Prop_lut6_I3_O)        0.124     8.653 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_2/O
+                         net (fo=66, routed)          0.807     9.460    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][0]_1
+    SLICE_X84Y116        LUT5 (Prop_lut5_I2_O)        0.124     9.584 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_1/O
+                         net (fo=34, routed)          0.628    10.212    datapath/div_mod_n_4
+    SLICE_X84Y120        LUT1 (Prop_lut1_I0_O)        0.124    10.336 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3/O
+                         net (fo=1, routed)           0.632    10.968    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3_n_0
+    SLICE_X81Y123        CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    11.548 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.548    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2_n_0
+    SLICE_X81Y124        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.662 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2/CO[3]
+                         net (fo=1, routed)           0.009    11.671    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2_n_0
+    SLICE_X81Y125        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.785 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.785    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2_n_0
+    SLICE_X81Y126        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.899 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.899    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2_n_0
+    SLICE_X81Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.013 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.013    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2_n_0
+    SLICE_X81Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.127 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.127    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2_n_0
+    SLICE_X81Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.241 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.241    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2_n_0
+    SLICE_X81Y130        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    12.463 f  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][31]_i_2/O[0]
+                         net (fo=1, routed)           0.961    13.424    datapath/div_mod/div_b0[28]
+    SLICE_X93Y129        LUT4 (Prop_lut4_I2_O)        0.299    13.723 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][29]_i_1/O
+                         net (fo=12, routed)          0.687    14.410    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][30]_0[28]
+    SLICE_X87Y128        LUT2 (Prop_lut2_I1_O)        0.124    14.534 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4/O
+                         net (fo=1, routed)           0.000    14.534    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4_n_0
+    SLICE_X87Y128        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398    14.932 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=203, routed)         0.791    15.722    datapath/div_mod/CO[0]
+    SLICE_X85Y127        LUT5 (Prop_lut5_I4_O)        0.124    15.846 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_10/O
+                         net (fo=9, routed)           0.203    16.049    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_0[0]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    16.173 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36/O
+                         net (fo=1, routed)           0.330    16.503    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    17.029 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    17.029    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X85Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.143 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    17.143    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X85Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.257 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    17.257    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X85Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.371 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=122, routed)         0.913    18.284    datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_quotient_reg[6][26]_datapath_div_mod_stage_gen_r_5_0[0]
+    SLICE_X85Y127        LUT4 (Prop_lut4_I3_O)        0.124    18.408 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_65/O
+                         net (fo=2, routed)           0.415    18.823    datapath/div_mod/p_116_out[2]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    18.947 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47/O
+                         net (fo=1, routed)           0.761    19.708    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47_n_0
+    SLICE_X87Y129        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    20.215 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28/CO[3]
+                         net (fo=1, routed)           0.000    20.215    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28_n_0
+    SLICE_X87Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.329 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    20.329    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X87Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.443 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    20.443    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X87Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.557 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=41, routed)          0.936    21.493    datapath/div_mod/p_121_out[0]
+    SLICE_X85Y132        LUT5 (Prop_lut5_I4_O)        0.124    21.617 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_3/O
+                         net (fo=4, routed)           0.533    22.150    datapath/div_mod/p_120_out[2]
+    SLICE_X82Y131        LUT6 (Prop_lut6_I5_O)        0.124    22.274 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32/O
+                         net (fo=1, routed)           0.480    22.754    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32_n_0
+    SLICE_X84Y131        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    23.261 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    23.261    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X84Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.375 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    23.375    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X84Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.489 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.489    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X84Y134        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.603 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=32, routed)          1.231    24.834    datapath/div_mod/p_125_out[0]
+    SLICE_X81Y134        LUT3 (Prop_lut3_I2_O)        0.124    24.958 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][23]_i_1/O
+                         net (fo=1, routed)           0.000    24.958    datapath/div_mod/p_124_out[23]
+    SLICE_X81Y134        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     20.000    20.000 r  
+    H16                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    21.380 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    23.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    23.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.713    25.478    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X81Y134        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][23]/C
+                         clock pessimism              0.441    25.919    
+                         clock uncertainty           -0.035    25.883    
+    SLICE_X81Y134        FDRE (Setup_fdre_C_D)        0.031    25.914    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][23]
+  -------------------------------------------------------------------
+                         required time                         25.914    
+                         arrival time                         -24.958    
+  -------------------------------------------------------------------
+                         slack                                  0.956    
+
+Slack (MET) :             0.960ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_rd_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][22]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk_pin rise@20.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        19.026ns  (logic 6.831ns (35.903%)  route 12.195ns (64.097%))
+  Logic Levels:           34  (CARRY4=21 LUT1=1 LUT2=1 LUT3=1 LUT4=2 LUT5=3 LUT6=5)
+  Clock Path Skew:        -0.057ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.480ns = ( 25.480 - 20.000 ) 
+    Source Clock Delay      (SCD):    5.978ns
+    Clock Pessimism Removal (CPR):    0.441ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.904     5.978    datapath/clk_IBUF_BUFG
+    SLICE_X67Y111        FDRE                                         r  datapath/ex_mem_rd_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y111        FDRE (Prop_fdre_C_Q)         0.419     6.397 r  datapath/ex_mem_rd_reg[4]/Q
+                         net (fo=4, routed)           1.000     7.396    datapath/div_mod/ex_mem_rd_reg[4][4]
+    SLICE_X66Y112        LUT6 (Prop_lut6_I1_O)        0.299     7.695 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7/O
+                         net (fo=2, routed)           0.833     8.529    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7_n_0
+    SLICE_X66Y113        LUT6 (Prop_lut6_I3_O)        0.124     8.653 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_2/O
+                         net (fo=66, routed)          0.807     9.460    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][0]_1
+    SLICE_X84Y116        LUT5 (Prop_lut5_I2_O)        0.124     9.584 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_1/O
+                         net (fo=34, routed)          0.628    10.212    datapath/div_mod_n_4
+    SLICE_X84Y120        LUT1 (Prop_lut1_I0_O)        0.124    10.336 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3/O
+                         net (fo=1, routed)           0.632    10.968    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3_n_0
+    SLICE_X81Y123        CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    11.548 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.548    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2_n_0
+    SLICE_X81Y124        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.662 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2/CO[3]
+                         net (fo=1, routed)           0.009    11.671    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2_n_0
+    SLICE_X81Y125        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.785 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.785    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2_n_0
+    SLICE_X81Y126        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.899 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.899    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2_n_0
+    SLICE_X81Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.013 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.013    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2_n_0
+    SLICE_X81Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.127 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.127    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2_n_0
+    SLICE_X81Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.241 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.241    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2_n_0
+    SLICE_X81Y130        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    12.463 f  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][31]_i_2/O[0]
+                         net (fo=1, routed)           0.961    13.424    datapath/div_mod/div_b0[28]
+    SLICE_X93Y129        LUT4 (Prop_lut4_I2_O)        0.299    13.723 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][29]_i_1/O
+                         net (fo=12, routed)          0.687    14.410    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][30]_0[28]
+    SLICE_X87Y128        LUT2 (Prop_lut2_I1_O)        0.124    14.534 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4/O
+                         net (fo=1, routed)           0.000    14.534    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4_n_0
+    SLICE_X87Y128        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398    14.932 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=203, routed)         0.791    15.722    datapath/div_mod/CO[0]
+    SLICE_X85Y127        LUT5 (Prop_lut5_I4_O)        0.124    15.846 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_10/O
+                         net (fo=9, routed)           0.203    16.049    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_0[0]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    16.173 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36/O
+                         net (fo=1, routed)           0.330    16.503    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    17.029 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    17.029    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X85Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.143 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    17.143    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X85Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.257 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    17.257    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X85Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.371 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=122, routed)         0.913    18.284    datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_quotient_reg[6][26]_datapath_div_mod_stage_gen_r_5_0[0]
+    SLICE_X85Y127        LUT4 (Prop_lut4_I3_O)        0.124    18.408 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_65/O
+                         net (fo=2, routed)           0.415    18.823    datapath/div_mod/p_116_out[2]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    18.947 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47/O
+                         net (fo=1, routed)           0.761    19.708    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47_n_0
+    SLICE_X87Y129        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    20.215 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28/CO[3]
+                         net (fo=1, routed)           0.000    20.215    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28_n_0
+    SLICE_X87Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.329 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    20.329    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X87Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.443 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    20.443    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X87Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.557 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=41, routed)          0.936    21.493    datapath/div_mod/p_121_out[0]
+    SLICE_X85Y132        LUT5 (Prop_lut5_I4_O)        0.124    21.617 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_3/O
+                         net (fo=4, routed)           0.533    22.150    datapath/div_mod/p_120_out[2]
+    SLICE_X82Y131        LUT6 (Prop_lut6_I5_O)        0.124    22.274 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32/O
+                         net (fo=1, routed)           0.480    22.754    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32_n_0
+    SLICE_X84Y131        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    23.261 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    23.261    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X84Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.375 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    23.375    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X84Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.489 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.489    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X84Y134        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.603 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=32, routed)          1.277    24.880    datapath/div_mod/p_125_out[0]
+    SLICE_X82Y135        LUT3 (Prop_lut3_I2_O)        0.124    25.004 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][22]_i_1/O
+                         net (fo=1, routed)           0.000    25.004    datapath/div_mod/p_124_out[22]
+    SLICE_X82Y135        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][22]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     20.000    20.000 r  
+    H16                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    21.380 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    23.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    23.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.715    25.480    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X82Y135        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][22]/C
+                         clock pessimism              0.441    25.921    
+                         clock uncertainty           -0.035    25.885    
+    SLICE_X82Y135        FDRE (Setup_fdre_C_D)        0.079    25.964    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][22]
+  -------------------------------------------------------------------
+                         required time                         25.964    
+                         arrival time                         -25.004    
+  -------------------------------------------------------------------
+                         slack                                  0.960    
+
+Slack (MET) :             0.968ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_rd_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][12]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk_pin rise@20.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        18.967ns  (logic 6.831ns (36.015%)  route 12.136ns (63.985%))
+  Logic Levels:           34  (CARRY4=21 LUT1=1 LUT2=1 LUT3=1 LUT4=2 LUT5=3 LUT6=5)
+  Clock Path Skew:        -0.059ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.478ns = ( 25.478 - 20.000 ) 
+    Source Clock Delay      (SCD):    5.978ns
+    Clock Pessimism Removal (CPR):    0.441ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.904     5.978    datapath/clk_IBUF_BUFG
+    SLICE_X67Y111        FDRE                                         r  datapath/ex_mem_rd_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y111        FDRE (Prop_fdre_C_Q)         0.419     6.397 r  datapath/ex_mem_rd_reg[4]/Q
+                         net (fo=4, routed)           1.000     7.396    datapath/div_mod/ex_mem_rd_reg[4][4]
+    SLICE_X66Y112        LUT6 (Prop_lut6_I1_O)        0.299     7.695 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7/O
+                         net (fo=2, routed)           0.833     8.529    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7_n_0
+    SLICE_X66Y113        LUT6 (Prop_lut6_I3_O)        0.124     8.653 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_2/O
+                         net (fo=66, routed)          0.807     9.460    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][0]_1
+    SLICE_X84Y116        LUT5 (Prop_lut5_I2_O)        0.124     9.584 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_1/O
+                         net (fo=34, routed)          0.628    10.212    datapath/div_mod_n_4
+    SLICE_X84Y120        LUT1 (Prop_lut1_I0_O)        0.124    10.336 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3/O
+                         net (fo=1, routed)           0.632    10.968    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3_n_0
+    SLICE_X81Y123        CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    11.548 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.548    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2_n_0
+    SLICE_X81Y124        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.662 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2/CO[3]
+                         net (fo=1, routed)           0.009    11.671    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2_n_0
+    SLICE_X81Y125        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.785 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.785    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2_n_0
+    SLICE_X81Y126        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.899 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.899    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2_n_0
+    SLICE_X81Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.013 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.013    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2_n_0
+    SLICE_X81Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.127 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.127    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2_n_0
+    SLICE_X81Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.241 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.241    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2_n_0
+    SLICE_X81Y130        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    12.463 f  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][31]_i_2/O[0]
+                         net (fo=1, routed)           0.961    13.424    datapath/div_mod/div_b0[28]
+    SLICE_X93Y129        LUT4 (Prop_lut4_I2_O)        0.299    13.723 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][29]_i_1/O
+                         net (fo=12, routed)          0.687    14.410    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][30]_0[28]
+    SLICE_X87Y128        LUT2 (Prop_lut2_I1_O)        0.124    14.534 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4/O
+                         net (fo=1, routed)           0.000    14.534    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4_n_0
+    SLICE_X87Y128        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398    14.932 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=203, routed)         0.791    15.722    datapath/div_mod/CO[0]
+    SLICE_X85Y127        LUT5 (Prop_lut5_I4_O)        0.124    15.846 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_10/O
+                         net (fo=9, routed)           0.203    16.049    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_0[0]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    16.173 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36/O
+                         net (fo=1, routed)           0.330    16.503    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    17.029 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    17.029    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X85Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.143 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    17.143    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X85Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.257 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    17.257    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X85Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.371 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=122, routed)         0.913    18.284    datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_quotient_reg[6][26]_datapath_div_mod_stage_gen_r_5_0[0]
+    SLICE_X85Y127        LUT4 (Prop_lut4_I3_O)        0.124    18.408 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_65/O
+                         net (fo=2, routed)           0.415    18.823    datapath/div_mod/p_116_out[2]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    18.947 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47/O
+                         net (fo=1, routed)           0.761    19.708    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47_n_0
+    SLICE_X87Y129        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    20.215 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28/CO[3]
+                         net (fo=1, routed)           0.000    20.215    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28_n_0
+    SLICE_X87Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.329 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    20.329    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X87Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.443 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    20.443    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X87Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.557 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=41, routed)          0.936    21.493    datapath/div_mod/p_121_out[0]
+    SLICE_X85Y132        LUT5 (Prop_lut5_I4_O)        0.124    21.617 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_3/O
+                         net (fo=4, routed)           0.533    22.150    datapath/div_mod/p_120_out[2]
+    SLICE_X82Y131        LUT6 (Prop_lut6_I5_O)        0.124    22.274 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32/O
+                         net (fo=1, routed)           0.480    22.754    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32_n_0
+    SLICE_X84Y131        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    23.261 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    23.261    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X84Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.375 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    23.375    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X84Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.489 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.489    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X84Y134        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.603 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=32, routed)          1.218    24.821    datapath/div_mod/p_125_out[0]
+    SLICE_X85Y133        LUT3 (Prop_lut3_I2_O)        0.124    24.945 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][12]_i_1/O
+                         net (fo=1, routed)           0.000    24.945    datapath/div_mod/p_124_out[12]
+    SLICE_X85Y133        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     20.000    20.000 r  
+    H16                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    21.380 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    23.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    23.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.713    25.478    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X85Y133        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][12]/C
+                         clock pessimism              0.441    25.919    
+                         clock uncertainty           -0.035    25.883    
+    SLICE_X85Y133        FDRE (Setup_fdre_C_D)        0.029    25.912    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][12]
+  -------------------------------------------------------------------
+                         required time                         25.912    
+                         arrival time                         -24.945    
+  -------------------------------------------------------------------
+                         slack                                  0.968    
+
+Slack (MET) :             0.970ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_rd_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][7]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk_pin rise@20.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        19.010ns  (logic 6.861ns (36.091%)  route 12.149ns (63.909%))
+  Logic Levels:           34  (CARRY4=21 LUT1=1 LUT2=1 LUT3=1 LUT4=2 LUT5=3 LUT6=5)
+  Clock Path Skew:        -0.059ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.478ns = ( 25.478 - 20.000 ) 
+    Source Clock Delay      (SCD):    5.978ns
+    Clock Pessimism Removal (CPR):    0.441ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.904     5.978    datapath/clk_IBUF_BUFG
+    SLICE_X67Y111        FDRE                                         r  datapath/ex_mem_rd_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y111        FDRE (Prop_fdre_C_Q)         0.419     6.397 r  datapath/ex_mem_rd_reg[4]/Q
+                         net (fo=4, routed)           1.000     7.396    datapath/div_mod/ex_mem_rd_reg[4][4]
+    SLICE_X66Y112        LUT6 (Prop_lut6_I1_O)        0.299     7.695 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7/O
+                         net (fo=2, routed)           0.833     8.529    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7_n_0
+    SLICE_X66Y113        LUT6 (Prop_lut6_I3_O)        0.124     8.653 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_2/O
+                         net (fo=66, routed)          0.807     9.460    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][0]_1
+    SLICE_X84Y116        LUT5 (Prop_lut5_I2_O)        0.124     9.584 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_1/O
+                         net (fo=34, routed)          0.628    10.212    datapath/div_mod_n_4
+    SLICE_X84Y120        LUT1 (Prop_lut1_I0_O)        0.124    10.336 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3/O
+                         net (fo=1, routed)           0.632    10.968    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3_n_0
+    SLICE_X81Y123        CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    11.548 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.548    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2_n_0
+    SLICE_X81Y124        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.662 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2/CO[3]
+                         net (fo=1, routed)           0.009    11.671    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2_n_0
+    SLICE_X81Y125        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.785 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.785    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2_n_0
+    SLICE_X81Y126        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.899 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.899    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2_n_0
+    SLICE_X81Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.013 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.013    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2_n_0
+    SLICE_X81Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.127 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.127    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2_n_0
+    SLICE_X81Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.241 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.241    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2_n_0
+    SLICE_X81Y130        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    12.463 f  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][31]_i_2/O[0]
+                         net (fo=1, routed)           0.961    13.424    datapath/div_mod/div_b0[28]
+    SLICE_X93Y129        LUT4 (Prop_lut4_I2_O)        0.299    13.723 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][29]_i_1/O
+                         net (fo=12, routed)          0.687    14.410    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][30]_0[28]
+    SLICE_X87Y128        LUT2 (Prop_lut2_I1_O)        0.124    14.534 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4/O
+                         net (fo=1, routed)           0.000    14.534    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4_n_0
+    SLICE_X87Y128        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398    14.932 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=203, routed)         0.791    15.722    datapath/div_mod/CO[0]
+    SLICE_X85Y127        LUT5 (Prop_lut5_I4_O)        0.124    15.846 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_10/O
+                         net (fo=9, routed)           0.203    16.049    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_0[0]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    16.173 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36/O
+                         net (fo=1, routed)           0.330    16.503    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    17.029 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    17.029    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X85Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.143 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    17.143    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X85Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.257 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    17.257    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X85Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.371 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=122, routed)         0.913    18.284    datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_quotient_reg[6][26]_datapath_div_mod_stage_gen_r_5_0[0]
+    SLICE_X85Y127        LUT4 (Prop_lut4_I3_O)        0.124    18.408 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_65/O
+                         net (fo=2, routed)           0.415    18.823    datapath/div_mod/p_116_out[2]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    18.947 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47/O
+                         net (fo=1, routed)           0.761    19.708    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47_n_0
+    SLICE_X87Y129        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    20.215 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28/CO[3]
+                         net (fo=1, routed)           0.000    20.215    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28_n_0
+    SLICE_X87Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.329 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    20.329    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X87Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.443 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    20.443    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X87Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.557 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=41, routed)          0.936    21.493    datapath/div_mod/p_121_out[0]
+    SLICE_X85Y132        LUT5 (Prop_lut5_I4_O)        0.124    21.617 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_3/O
+                         net (fo=4, routed)           0.533    22.150    datapath/div_mod/p_120_out[2]
+    SLICE_X82Y131        LUT6 (Prop_lut6_I5_O)        0.124    22.274 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32/O
+                         net (fo=1, routed)           0.480    22.754    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32_n_0
+    SLICE_X84Y131        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    23.261 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    23.261    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X84Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.375 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    23.375    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X84Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.489 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.489    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X84Y134        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.603 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=32, routed)          1.231    24.834    datapath/div_mod/p_125_out[0]
+    SLICE_X81Y134        LUT3 (Prop_lut3_I2_O)        0.154    24.988 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][7]_i_1/O
+                         net (fo=1, routed)           0.000    24.988    datapath/div_mod/p_124_out[7]
+    SLICE_X81Y134        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     20.000    20.000 r  
+    H16                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    21.380 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    23.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    23.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.713    25.478    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X81Y134        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][7]/C
+                         clock pessimism              0.441    25.919    
+                         clock uncertainty           -0.035    25.883    
+    SLICE_X81Y134        FDRE (Setup_fdre_C_D)        0.075    25.958    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][7]
+  -------------------------------------------------------------------
+                         required time                         25.958    
+                         arrival time                         -24.988    
+  -------------------------------------------------------------------
+                         slack                                  0.970    
+
+Slack (MET) :             0.970ns  (required time - arrival time)
+  Source:                 datapath/ex_mem_rd_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][25]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk_pin rise@20.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        19.055ns  (logic 6.860ns (36.001%)  route 12.195ns (63.999%))
+  Logic Levels:           34  (CARRY4=21 LUT1=1 LUT2=1 LUT3=1 LUT4=2 LUT5=3 LUT6=5)
+  Clock Path Skew:        -0.057ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.480ns = ( 25.480 - 20.000 ) 
+    Source Clock Delay      (SCD):    5.978ns
+    Clock Pessimism Removal (CPR):    0.441ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.451     1.451 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.522     3.973    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     4.074 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.904     5.978    datapath/clk_IBUF_BUFG
+    SLICE_X67Y111        FDRE                                         r  datapath/ex_mem_rd_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y111        FDRE (Prop_fdre_C_Q)         0.419     6.397 r  datapath/ex_mem_rd_reg[4]/Q
+                         net (fo=4, routed)           1.000     7.396    datapath/div_mod/ex_mem_rd_reg[4][4]
+    SLICE_X66Y112        LUT6 (Prop_lut6_I1_O)        0.299     7.695 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7/O
+                         net (fo=2, routed)           0.833     8.529    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_7_n_0
+    SLICE_X66Y113        LUT6 (Prop_lut6_I3_O)        0.124     8.653 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_2/O
+                         net (fo=66, routed)          0.807     9.460    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][0]_1
+    SLICE_X84Y116        LUT5 (Prop_lut5_I2_O)        0.124     9.584 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][0]_i_1/O
+                         net (fo=34, routed)          0.628    10.212    datapath/div_mod_n_4
+    SLICE_X84Y120        LUT1 (Prop_lut1_I0_O)        0.124    10.336 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3/O
+                         net (fo=1, routed)           0.632    10.968    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor[0][4]_i_3_n_0
+    SLICE_X81Y123        CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    11.548 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.548    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][4]_i_2_n_0
+    SLICE_X81Y124        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.662 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2/CO[3]
+                         net (fo=1, routed)           0.009    11.671    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][8]_i_2_n_0
+    SLICE_X81Y125        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.785 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.785    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][12]_i_2_n_0
+    SLICE_X81Y126        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.899 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    11.899    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][16]_i_2_n_0
+    SLICE_X81Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.013 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.013    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][20]_i_2_n_0
+    SLICE_X81Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.127 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.127    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][24]_i_2_n_0
+    SLICE_X81Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    12.241 r  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2/CO[3]
+                         net (fo=1, routed)           0.000    12.241    datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][28]_i_2_n_0
+    SLICE_X81Y130        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222    12.463 f  datapath/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][31]_i_2/O[0]
+                         net (fo=1, routed)           0.961    13.424    datapath/div_mod/div_b0[28]
+    SLICE_X93Y129        LUT4 (Prop_lut4_I2_O)        0.299    13.723 f  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor[0][29]_i_1/O
+                         net (fo=12, routed)          0.687    14.410    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_divisor_reg[0][30]_0[28]
+    SLICE_X87Y128        LUT2 (Prop_lut2_I1_O)        0.124    14.534 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4/O
+                         net (fo=1, routed)           0.000    14.534    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_4_n_0
+    SLICE_X87Y128        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398    14.932 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][23]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=203, routed)         0.791    15.722    datapath/div_mod/CO[0]
+    SLICE_X85Y127        LUT5 (Prop_lut5_I4_O)        0.124    15.846 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_10/O
+                         net (fo=9, routed)           0.203    16.049    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][3]_0[0]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    16.173 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36/O
+                         net (fo=1, routed)           0.330    16.503    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_36_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    17.029 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    17.029    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X85Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.143 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    17.143    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X85Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.257 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    17.257    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X85Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    17.371 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][22]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=122, routed)         0.913    18.284    datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_quotient_reg[6][26]_datapath_div_mod_stage_gen_r_5_0[0]
+    SLICE_X85Y127        LUT4 (Prop_lut4_I3_O)        0.124    18.408 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_65/O
+                         net (fo=2, routed)           0.415    18.823    datapath/div_mod/p_116_out[2]
+    SLICE_X85Y127        LUT6 (Prop_lut6_I5_O)        0.124    18.947 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47/O
+                         net (fo=1, routed)           0.761    19.708    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_47_n_0
+    SLICE_X87Y129        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    20.215 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28/CO[3]
+                         net (fo=1, routed)           0.000    20.215    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_28_n_0
+    SLICE_X87Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.329 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    20.329    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X87Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.443 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    20.443    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X87Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    20.557 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][21]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=41, routed)          0.936    21.493    datapath/div_mod/p_121_out[0]
+    SLICE_X85Y132        LUT5 (Prop_lut5_I4_O)        0.124    21.617 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][3]_i_3/O
+                         net (fo=4, routed)           0.533    22.150    datapath/div_mod/p_120_out[2]
+    SLICE_X82Y131        LUT6 (Prop_lut6_I5_O)        0.124    22.274 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32/O
+                         net (fo=1, routed)           0.480    22.754    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_32_n_0
+    SLICE_X84Y131        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    23.261 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21/CO[3]
+                         net (fo=1, routed)           0.000    23.261    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_21_n_0
+    SLICE_X84Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.375 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11/CO[3]
+                         net (fo=1, routed)           0.000    23.375    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_11_n_0
+    SLICE_X84Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.489 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2/CO[3]
+                         net (fo=1, routed)           0.000    23.489    datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_2_n_0
+    SLICE_X84Y134        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    23.603 r  datapath/div_mod/stage_gen[5].gen_pipeline_regs.stage_quotient_reg[5][20]_srl6___datapath_div_mod_stage_gen_r_4_i_1/CO[3]
+                         net (fo=32, routed)          1.277    24.880    datapath/div_mod/p_125_out[0]
+    SLICE_X82Y135        LUT3 (Prop_lut3_I2_O)        0.153    25.033 r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder[0][25]_i_1/O
+                         net (fo=1, routed)           0.000    25.033    datapath/div_mod/p_124_out[25]
+    SLICE_X82Y135        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][25]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     20.000    20.000 r  
+    H16                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         1.380    21.380 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           2.293    23.673    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    23.764 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       1.715    25.480    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X82Y135        FDRE                                         r  datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][25]/C
+                         clock pessimism              0.441    25.921    
+                         clock uncertainty           -0.035    25.885    
+    SLICE_X82Y135        FDRE (Setup_fdre_C_D)        0.118    26.003    datapath/div_mod/stage_gen[0].gen_pipeline_regs.stage_remainder_reg[0][25]
+  -------------------------------------------------------------------
+                         required time                         26.003    
+                         arrival time                         -25.033    
+  -------------------------------------------------------------------
+                         slack                                  0.970    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.155ns  (arrival time - required time)
+  Source:                 datapath/if_id_pc_reg[10]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/id_ex_pc_reg[10]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.260ns  (logic 0.141ns (54.313%)  route 0.119ns (45.687%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.033ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.322ns
+    Source Clock Delay      (SCD):    1.796ns
+    Clock Pessimism Removal (CPR):    0.494ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.709     1.796    datapath/clk_IBUF_BUFG
+    SLICE_X110Y120       FDRE                                         r  datapath/if_id_pc_reg[10]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X110Y120       FDRE (Prop_fdre_C_Q)         0.141     1.937 r  datapath/if_id_pc_reg[10]/Q
+                         net (fo=1, routed)           0.119     2.055    datapath/if_id_pc[10]
+    SLICE_X109Y120       FDRE                                         r  datapath/id_ex_pc_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.980     2.322    datapath/clk_IBUF_BUFG
+    SLICE_X109Y120       FDRE                                         r  datapath/id_ex_pc_reg[10]/C
+                         clock pessimism             -0.494     1.829    
+    SLICE_X109Y120       FDRE (Hold_fdre_C_D)         0.072     1.901    datapath/id_ex_pc_reg[10]
+  -------------------------------------------------------------------
+                         required time                         -1.901    
+                         arrival time                           2.055    
+  -------------------------------------------------------------------
+                         slack                                  0.155    
+
+Slack (MET) :             0.199ns  (arrival time - required time)
+  Source:                 datapath/if_id_pc_reg[28]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/id_ex_pc_reg[28]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.268ns  (logic 0.141ns (52.578%)  route 0.127ns (47.422%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.014ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.321ns
+    Source Clock Delay      (SCD):    1.794ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.707     1.794    datapath/clk_IBUF_BUFG
+    SLICE_X109Y128       FDRE                                         r  datapath/if_id_pc_reg[28]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X109Y128       FDRE (Prop_fdre_C_Q)         0.141     1.935 r  datapath/if_id_pc_reg[28]/Q
+                         net (fo=1, routed)           0.127     2.062    datapath/if_id_pc[28]
+    SLICE_X107Y128       FDRE                                         r  datapath/id_ex_pc_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.979     2.321    datapath/clk_IBUF_BUFG
+    SLICE_X107Y128       FDRE                                         r  datapath/id_ex_pc_reg[28]/C
+                         clock pessimism             -0.514     1.808    
+    SLICE_X107Y128       FDRE (Hold_fdre_C_D)         0.055     1.863    datapath/id_ex_pc_reg[28]
+  -------------------------------------------------------------------
+                         required time                         -1.863    
+                         arrival time                           2.062    
+  -------------------------------------------------------------------
+                         slack                                  0.199    
+
+Slack (MET) :             0.203ns  (arrival time - required time)
+  Source:                 datapath/ex_mem_rd_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/mem_wb_rd_reg[1]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.283ns  (logic 0.141ns (49.774%)  route 0.142ns (50.226%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.014ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.272ns
+    Source Clock Delay      (SCD):    1.746ns
+    Clock Pessimism Removal (CPR):    0.513ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.659     1.746    datapath/clk_IBUF_BUFG
+    SLICE_X67Y111        FDRE                                         r  datapath/ex_mem_rd_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X67Y111        FDRE (Prop_fdre_C_Q)         0.141     1.887 r  datapath/ex_mem_rd_reg[1]/Q
+                         net (fo=4, routed)           0.142     2.029    datapath/ex_mem_rd[1]
+    SLICE_X67Y112        FDRE                                         r  datapath/mem_wb_rd_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.930     2.272    datapath/clk_IBUF_BUFG
+    SLICE_X67Y112        FDRE                                         r  datapath/mem_wb_rd_reg[1]/C
+                         clock pessimism             -0.513     1.760    
+    SLICE_X67Y112        FDRE (Hold_fdre_C_D)         0.066     1.826    datapath/mem_wb_rd_reg[1]
+  -------------------------------------------------------------------
+                         required time                         -1.826    
+                         arrival time                           2.029    
+  -------------------------------------------------------------------
+                         slack                                  0.203    
+
+Slack (MET) :             0.207ns  (arrival time - required time)
+  Source:                 datapath/if_id_pc_reg[22]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/id_ex_pc_reg[22]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.277ns  (logic 0.141ns (50.871%)  route 0.136ns (49.129%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.013ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.321ns
+    Source Clock Delay      (SCD):    1.795ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.708     1.795    datapath/clk_IBUF_BUFG
+    SLICE_X107Y129       FDRE                                         r  datapath/if_id_pc_reg[22]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X107Y129       FDRE (Prop_fdre_C_Q)         0.141     1.936 r  datapath/if_id_pc_reg[22]/Q
+                         net (fo=1, routed)           0.136     2.072    datapath/if_id_pc[22]
+    SLICE_X107Y128       FDRE                                         r  datapath/id_ex_pc_reg[22]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.979     2.321    datapath/clk_IBUF_BUFG
+    SLICE_X107Y128       FDRE                                         r  datapath/id_ex_pc_reg[22]/C
+                         clock pessimism             -0.514     1.808    
+    SLICE_X107Y128       FDRE (Hold_fdre_C_D)         0.057     1.865    datapath/id_ex_pc_reg[22]
+  -------------------------------------------------------------------
+                         required time                         -1.865    
+                         arrival time                           2.072    
+  -------------------------------------------------------------------
+                         slack                                  0.207    
+
+Slack (MET) :             0.207ns  (arrival time - required time)
+  Source:                 datapath/if_id_pc_reg[17]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/id_ex_pc_reg[17]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.279ns  (logic 0.141ns (50.506%)  route 0.138ns (49.494%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.015ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.320ns
+    Source Clock Delay      (SCD):    1.792ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.705     1.792    datapath/clk_IBUF_BUFG
+    SLICE_X109Y126       FDRE                                         r  datapath/if_id_pc_reg[17]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X109Y126       FDRE (Prop_fdre_C_Q)         0.141     1.933 r  datapath/if_id_pc_reg[17]/Q
+                         net (fo=1, routed)           0.138     2.071    datapath/if_id_pc[17]
+    SLICE_X109Y127       FDRE                                         r  datapath/id_ex_pc_reg[17]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.978     2.320    datapath/clk_IBUF_BUFG
+    SLICE_X109Y127       FDRE                                         r  datapath/id_ex_pc_reg[17]/C
+                         clock pessimism             -0.514     1.807    
+    SLICE_X109Y127       FDRE (Hold_fdre_C_D)         0.057     1.864    datapath/id_ex_pc_reg[17]
+  -------------------------------------------------------------------
+                         required time                         -1.864    
+                         arrival time                           2.071    
+  -------------------------------------------------------------------
+                         slack                                  0.207    
+
+Slack (MET) :             0.208ns  (arrival time - required time)
+  Source:                 datapath/div_mod/stage_gen[2].gen_pipeline_regs.stage_divisor_reg[2][8]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[3].gen_pipeline_regs.stage_divisor_reg[3][8]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.313ns  (logic 0.141ns (45.026%)  route 0.172ns (54.974%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.035ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.275ns
+    Source Clock Delay      (SCD):    1.747ns
+    Clock Pessimism Removal (CPR):    0.494ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.660     1.747    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X63Y140        FDRE                                         r  datapath/div_mod/stage_gen[2].gen_pipeline_regs.stage_divisor_reg[2][8]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y140        FDRE (Prop_fdre_C_Q)         0.141     1.888 r  datapath/div_mod/stage_gen[2].gen_pipeline_regs.stage_divisor_reg[2][8]/Q
+                         net (fo=13, routed)          0.172     2.060    datapath/div_mod/p_63_out[8]
+    SLICE_X67Y140        FDRE                                         r  datapath/div_mod/stage_gen[3].gen_pipeline_regs.stage_divisor_reg[3][8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.933     2.275    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X67Y140        FDRE                                         r  datapath/div_mod/stage_gen[3].gen_pipeline_regs.stage_divisor_reg[3][8]/C
+                         clock pessimism             -0.494     1.782    
+    SLICE_X67Y140        FDRE (Hold_fdre_C_D)         0.070     1.852    datapath/div_mod/stage_gen[3].gen_pipeline_regs.stage_divisor_reg[3][8]
+  -------------------------------------------------------------------
+                         required time                         -1.852    
+                         arrival time                           2.060    
+  -------------------------------------------------------------------
+                         slack                                  0.208    
+
+Slack (MET) :             0.209ns  (arrival time - required time)
+  Source:                 datapath/if_id_pc_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/id_ex_pc_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.279ns  (logic 0.141ns (50.506%)  route 0.138ns (49.494%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.013ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.320ns
+    Source Clock Delay      (SCD):    1.794ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.707     1.794    datapath/clk_IBUF_BUFG
+    SLICE_X107Y121       FDRE                                         r  datapath/if_id_pc_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X107Y121       FDRE (Prop_fdre_C_Q)         0.141     1.935 r  datapath/if_id_pc_reg[0]/Q
+                         net (fo=1, routed)           0.138     2.073    datapath/if_id_pc[0]
+    SLICE_X107Y122       FDRE                                         r  datapath/id_ex_pc_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.978     2.320    datapath/clk_IBUF_BUFG
+    SLICE_X107Y122       FDRE                                         r  datapath/id_ex_pc_reg[0]/C
+                         clock pessimism             -0.514     1.807    
+    SLICE_X107Y122       FDRE (Hold_fdre_C_D)         0.057     1.864    datapath/id_ex_pc_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -1.864    
+                         arrival time                           2.073    
+  -------------------------------------------------------------------
+                         slack                                  0.209    
+
+Slack (MET) :             0.211ns  (arrival time - required time)
+  Source:                 datapath/div_mod/stage_gen[1].gen_pipeline_regs.stage_dividend_reg[1][25]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/div_mod/stage_gen[2].gen_pipeline_regs.stage_dividend_reg[2][29]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.274ns  (logic 0.164ns (59.853%)  route 0.110ns (40.147%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.279ns
+    Source Clock Delay      (SCD):    1.751ns
+    Clock Pessimism Removal (CPR):    0.529ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.664     1.751    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X82Y140        FDRE                                         r  datapath/div_mod/stage_gen[1].gen_pipeline_regs.stage_dividend_reg[1][25]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X82Y140        FDRE (Prop_fdre_C_Q)         0.164     1.915 r  datapath/div_mod/stage_gen[1].gen_pipeline_regs.stage_dividend_reg[1][25]/Q
+                         net (fo=1, routed)           0.110     2.025    datapath/div_mod/p_78_out[26]
+    SLICE_X82Y140        FDRE                                         r  datapath/div_mod/stage_gen[2].gen_pipeline_regs.stage_dividend_reg[2][29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.937     2.279    datapath/div_mod/clk_IBUF_BUFG
+    SLICE_X82Y140        FDRE                                         r  datapath/div_mod/stage_gen[2].gen_pipeline_regs.stage_dividend_reg[2][29]/C
+                         clock pessimism             -0.529     1.751    
+    SLICE_X82Y140        FDRE (Hold_fdre_C_D)         0.063     1.814    datapath/div_mod/stage_gen[2].gen_pipeline_regs.stage_dividend_reg[2][29]
+  -------------------------------------------------------------------
+                         required time                         -1.814    
+                         arrival time                           2.025    
+  -------------------------------------------------------------------
+                         slack                                  0.211    
+
+Slack (MET) :             0.212ns  (arrival time - required time)
+  Source:                 datapath/if_id_pc_reg[21]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/id_ex_pc_reg[21]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.321ns  (logic 0.141ns (43.932%)  route 0.180ns (56.068%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.037ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.324ns
+    Source Clock Delay      (SCD):    1.794ns
+    Clock Pessimism Removal (CPR):    0.494ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.707     1.794    datapath/clk_IBUF_BUFG
+    SLICE_X109Y128       FDRE                                         r  datapath/if_id_pc_reg[21]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X109Y128       FDRE (Prop_fdre_C_Q)         0.141     1.935 r  datapath/if_id_pc_reg[21]/Q
+                         net (fo=1, routed)           0.180     2.115    datapath/if_id_pc[21]
+    SLICE_X110Y128       FDRE                                         r  datapath/id_ex_pc_reg[21]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.982     2.324    datapath/clk_IBUF_BUFG
+    SLICE_X110Y128       FDRE                                         r  datapath/id_ex_pc_reg[21]/C
+                         clock pessimism             -0.494     1.831    
+    SLICE_X110Y128       FDRE (Hold_fdre_C_D)         0.072     1.903    datapath/id_ex_pc_reg[21]
+  -------------------------------------------------------------------
+                         required time                         -1.903    
+                         arrival time                           2.115    
+  -------------------------------------------------------------------
+                         slack                                  0.212    
+
+Slack (MET) :             0.215ns  (arrival time - required time)
+  Source:                 datapath/pc_current_reg[26]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            datapath/if_id_pc_reg[26]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.319ns  (logic 0.141ns (44.208%)  route 0.178ns (55.792%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.034ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.321ns
+    Source Clock Delay      (SCD):    1.794ns
+    Clock Pessimism Removal (CPR):    0.494ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.219     0.219 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.842     1.060    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.086 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.707     1.794    datapath/clk_IBUF_BUFG
+    SLICE_X106Y127       FDRE                                         r  datapath/pc_current_reg[26]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X106Y127       FDRE (Prop_fdre_C_Q)         0.141     1.935 r  datapath/pc_current_reg[26]/Q
+                         net (fo=2, routed)           0.178     2.113    datapath/pc_current_reg_n_0_[26]
+    SLICE_X110Y126       FDRE                                         r  datapath/if_id_pc_reg[26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    H16                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    H16                  IBUF (Prop_ibuf_I_O)         0.406     0.406 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.907     1.313    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.342 r  clk_IBUF_BUFG_inst/O
+                         net (fo=10353, routed)       0.979     2.321    datapath/clk_IBUF_BUFG
+    SLICE_X110Y126       FDRE                                         r  datapath/if_id_pc_reg[26]/C
+                         clock pessimism             -0.494     1.828    
+    SLICE_X110Y126       FDRE (Hold_fdre_C_D)         0.070     1.898    datapath/if_id_pc_reg[26]
+  -------------------------------------------------------------------
+                         required time                         -1.898    
+                         arrival time                           2.113    
+  -------------------------------------------------------------------
+                         slack                                  0.215    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         sys_clk_pin
+Waveform(ns):       { 0.000 10.000 }
+Period(ns):         20.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin      Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location        Pin
+Min Period        n/a     BUFG/I       n/a            2.155         20.000      17.845     BUFGCTRL_X0Y16  clk_IBUF_BUFG_inst/I
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X113Y126  datapath/div_counter_reg[0]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X113Y126  datapath/div_counter_reg[1]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X113Y126  datapath/div_counter_reg[2]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X113Y126  datapath/div_counter_reg[3]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X101Y149  datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_remainder_reg[6][22]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X100Y144  datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_remainder_reg[6][23]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X100Y147  datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_remainder_reg[6][24]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X101Y147  datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_remainder_reg[6][25]/C
+Min Period        n/a     FDRE/C       n/a            1.000         20.000      19.000     SLICE_X100Y148  datapath/div_mod/stage_gen[6].gen_pipeline_regs.stage_remainder_reg[6][26]/C
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X82Y89    memory/mem_array_reg_2688_2815_19_19/DP.HIGH/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X82Y89    memory/mem_array_reg_2688_2815_19_19/DP.LOW/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X92Y100   memory/mem_array_reg_4608_4735_16_16/DP.HIGH/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X92Y100   memory/mem_array_reg_4608_4735_16_16/DP.LOW/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y123  memory/mem_array_reg_512_639_25_25/DP.HIGH/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y123  memory/mem_array_reg_512_639_25_25/DP.LOW/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y100  memory/mem_array_reg_7680_7807_31_31/DP.HIGH/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y100  memory/mem_array_reg_7680_7807_31_31/DP.LOW/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X82Y89    memory/mem_array_reg_2688_2815_19_19/SP.HIGH/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X82Y89    memory/mem_array_reg_2688_2815_19_19/SP.LOW/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X90Y37    memory/mem_array_reg_6528_6655_11_11/DP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X90Y37    memory/mem_array_reg_6528_6655_11_11/DP.LOW/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X90Y37    memory/mem_array_reg_6528_6655_11_11/SP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X90Y37    memory/mem_array_reg_6528_6655_11_11/SP.LOW/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y37   memory/mem_array_reg_7808_7935_9_9/DP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y37   memory/mem_array_reg_7808_7935_9_9/DP.LOW/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y37   memory/mem_array_reg_7808_7935_9_9/SP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X112Y37   memory/mem_array_reg_7808_7935_9_9/SP.LOW/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X94Y37    memory/mem_array_reg_7936_8063_10_10/DP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         10.000      8.750      SLICE_X94Y37    memory/mem_array_reg_7936_8063_10_10/DP.LOW/CLK
+
+
+

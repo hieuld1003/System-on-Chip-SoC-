@@ -1,0 +1,502 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Fri Dec 12 17:07:12 2025
+# Process ID: 5600
+# Current directory: D:/Download/Year_3/SoC/Lab/Lab3/Lab3.runs/synth_1
+# Command line: vivado.exe -log Processor.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Processor.tcl
+# Log file: D:/Download/Year_3/SoC/Lab/Lab3/Lab3.runs/synth_1/Processor.vds
+# Journal file: D:/Download/Year_3/SoC/Lab/Lab3/Lab3.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source Processor.tcl -notrace
+Command: synth_design -top Processor -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 18708 
+WARNING: [Synth 8-2490] overwriting previous definition of module divider_unsigned [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/divider_unsigned.v:23]
+WARNING: [Synth 8-2490] overwriting previous definition of module gp1 [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:3]
+WARNING: [Synth 8-2490] overwriting previous definition of module gp4 [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:14]
+WARNING: [Synth 8-2490] overwriting previous definition of module gp8 [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:39]
+WARNING: [Synth 8-2490] overwriting previous definition of module cla [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:110]
+WARNING: [Synth 8-2490] overwriting previous definition of module MemorySingleCycle [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:333]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 350.398 ; gain = 112.293
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Processor' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:385]
+INFO: [Synth 8-6157] synthesizing module 'MemorySingleCycle' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:333]
+	Parameter NUM_WORDS bound to: 8192 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'mem_initial_contents.hex' is read successfully [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:348]
+INFO: [Synth 8-6155] done synthesizing module 'MemorySingleCycle' (1#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:333]
+INFO: [Synth 8-6157] synthesizing module 'DatapathSingleCycle' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:38]
+	Parameter OpLoad bound to: 7'b0000011 
+	Parameter OpStore bound to: 7'b0100011 
+	Parameter OpBranch bound to: 7'b1100011 
+	Parameter OpJalr bound to: 7'b1100111 
+	Parameter OpJal bound to: 7'b1101111 
+	Parameter OpRegImm bound to: 7'b0010011 
+	Parameter OpRegReg bound to: 7'b0110011 
+	Parameter OpEnviron bound to: 7'b1110011 
+	Parameter OpAuipc bound to: 7'b0010111 
+	Parameter OpLui bound to: 7'b0110111 
+INFO: [Synth 8-6157] synthesizing module 'RegFile' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:11]
+	Parameter NumRegs bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'RegFile' (2#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:11]
+INFO: [Synth 8-6157] synthesizing module 'cla' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:110]
+INFO: [Synth 8-6157] synthesizing module 'gp1' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'gp1' (3#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:3]
+INFO: [Synth 8-6157] synthesizing module 'gp4' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:14]
+INFO: [Synth 8-6155] done synthesizing module 'gp4' (4#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:14]
+INFO: [Synth 8-6157] synthesizing module 'gp8' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:39]
+INFO: [Synth 8-6155] done synthesizing module 'gp8' (5#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:39]
+INFO: [Synth 8-6155] done synthesizing module 'cla' (6#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/cla.v:110]
+INFO: [Synth 8-6157] synthesizing module 'divider_unsigned' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/divider_unsigned.v:23]
+INFO: [Synth 8-6157] synthesizing module 'divu_1iter' [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/new/divu_1iter.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'divu_1iter' (7#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/new/divu_1iter.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'divider_unsigned' (8#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/divider_unsigned.v:23]
+WARNING: [Synth 8-6014] Unused sequential element cycles_current_reg was removed.  [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:102]
+WARNING: [Synth 8-6014] Unused sequential element num_inst_current_reg was removed.  [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:103]
+INFO: [Synth 8-6155] done synthesizing module 'DatapathSingleCycle' (9#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:38]
+INFO: [Synth 8-6155] done synthesizing module 'Processor' (10#1) [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:385]
+WARNING: [Synth 8-3331] design MemorySingleCycle has unconnected port rst
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 391.160 ; gain = 153.055
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 391.160 ; gain = 153.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 391.160 ; gain = 153.055
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/constrs_1/imports/digilent-xdc-master/Arty-Z7-20-Master.xdc]
+WARNING: [Vivado 12-507] No nets matched 'clock_mem_IBUF'. [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/constrs_1/imports/digilent-xdc-master/Arty-Z7-20-Master.xdc:11]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/constrs_1/imports/digilent-xdc-master/Arty-Z7-20-Master.xdc:11]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/constrs_1/imports/digilent-xdc-master/Arty-Z7-20-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/constrs_1/imports/digilent-xdc-master/Arty-Z7-20-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Processor_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Processor_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 777.367 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 777.367 ; gain = 539.262
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 777.367 ; gain = 539.262
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 777.367 ; gain = 539.262
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "regs_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[15]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[16]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[17]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[18]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[19]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[20]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[21]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[22]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[23]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[24]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[25]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[26]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[27]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[28]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[29]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[30]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "regs_reg[31]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 4 [D:/Download/Year_3/SoC/Lab/Lab3/Lab3.srcs/sources_1/imports/Lab3/DatapathSingleCycle.v:179]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 777.367 ; gain = 539.262
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     64 Bit       Adders := 1     
+	   3 Input     32 Bit       Adders := 32    
+	   2 Input     32 Bit       Adders := 9     
+	   2 Input     13 Bit       Adders := 2     
++---XORs : 
+	   3 Input     32 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 34    
++---RAMs : 
+	             256K Bit         RAMs := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 62    
+	  33 Input     32 Bit        Muxes := 2     
+	   4 Input     32 Bit        Muxes := 1     
+	   6 Input     32 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 2     
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 32    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module MemorySingleCycle 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     13 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 1     
++---RAMs : 
+	             256K Bit         RAMs := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 6     
+	   2 Input      8 Bit        Muxes := 1     
+Module RegFile 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 32    
++---Muxes : 
+	  33 Input     32 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 32    
+Module cla 
+Detailed RTL Component Info : 
++---XORs : 
+	   3 Input     32 Bit         XORs := 1     
+Module divu_1iter 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     32 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module DatapathSingleCycle 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     64 Bit       Adders := 1     
+	   2 Input     32 Bit       Adders := 9     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 24    
+	   4 Input     32 Bit        Muxes := 1     
+	   6 Input     32 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 2     
+	   4 Input      4 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+DSP Report: Generating DSP mul_full, operation Mode is: A*B.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+DSP Report: Generating DSP mul_full, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+DSP Report: Generating DSP mul_full, operation Mode is: A*B.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+DSP Report: Generating DSP mul_full, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+DSP Report: operator mul_full is absorbed into DSP mul_full.
+WARNING: [Synth 8-3331] design divu_1iter has unconnected port i_remainder[31]
+WARNING: [Synth 8-3331] design divu_1iter has unconnected port i_quotient[31]
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][31]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][30]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][29]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][28]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][27]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][26]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][25]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][24]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][23]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][22]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][21]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][20]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][19]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][18]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][17]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][16]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][15]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][14]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][13]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][12]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][11]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][10]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][9]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][8]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][7]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][6]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][5]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][4]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][3]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][2]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][1]) is unused and will be removed from module Processor.
+WARNING: [Synth 8-3332] Sequential element (datapath/rf/regs_reg[0][0]) is unused and will be removed from module Processor.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:06 ; elapsed = 00:02:09 . Memory (MB): peak = 777.367 ; gain = 539.262
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++------------+----------------------+-----------+----------------------+--------------------+
+|Module Name | RTL Object           | Inference | Size (Depth x Width) | Primitives         | 
++------------+----------------------+-----------+----------------------+--------------------+
+|Processor   | memory/mem_array_reg | Implied   | 8 K x 32             | RAM128X1D x 2048   | 
++------------+----------------------+-----------+----------------------+--------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping  Report (see note below)
++--------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name         | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|DatapathSingleCycle | A*B            | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|DatapathSingleCycle | (PCIN>>17)+A*B | 16     | 16     | -      | -      | 30     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|DatapathSingleCycle | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|DatapathSingleCycle | (PCIN>>17)+A*B | 18     | 16     | -      | -      | 47     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++--------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:18 ; elapsed = 00:02:23 . Memory (MB): peak = 819.918 ; gain = 581.812
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:00 ; elapsed = 00:03:06 . Memory (MB): peak = 981.973 ; gain = 743.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping  Report
++------------+----------------------+-----------+----------------------+--------------------+
+|Module Name | RTL Object           | Inference | Size (Depth x Width) | Primitives         | 
++------------+----------------------+-----------+----------------------+--------------------+
+|Processor   | memory/mem_array_reg | Implied   | 8 K x 32             | RAM128X1D x 2048   | 
++------------+----------------------+-----------+----------------------+--------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:18 ; elapsed = 00:03:23 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:19 ; elapsed = 00:03:25 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:19 ; elapsed = 00:03:25 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:20 ; elapsed = 00:03:26 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:21 ; elapsed = 00:03:26 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:21 ; elapsed = 00:03:26 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:21 ; elapsed = 00:03:26 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     2|
+|2     |CARRY4    |   506|
+|3     |DSP48E1   |     4|
+|4     |LUT1      |   131|
+|5     |LUT2      |   390|
+|6     |LUT3      |   699|
+|7     |LUT4      |  1043|
+|8     |LUT5      |   923|
+|9     |LUT6      |  3603|
+|10    |MUXF7     |   763|
+|11    |MUXF8     |   254|
+|12    |RAM128X1D |  2048|
+|13    |FDRE      |  1056|
+|14    |IBUF      |     3|
+|15    |OBUF      |     1|
++------+----------+------+
+
+Report Instance Areas: 
++------+-----------+--------------------+------+
+|      |Instance   |Module              |Cells |
++------+-----------+--------------------+------+
+|1     |top        |                    | 11426|
+|2     |  datapath |DatapathSingleCycle |  6846|
+|3     |    rf     |RegFile             |  6682|
+|4     |  memory   |MemorySingleCycle   |  4573|
++------+-----------+--------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:21 ; elapsed = 00:03:26 . Memory (MB): peak = 1091.434 ; gain = 853.328
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 34 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:09 ; elapsed = 00:03:17 . Memory (MB): peak = 1091.434 ; gain = 467.121
+Synthesis Optimization Complete : Time (s): cpu = 00:03:21 ; elapsed = 00:03:27 . Memory (MB): peak = 1091.434 ; gain = 853.328
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 3578 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 2048 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2048 instances were transformed.
+  RAM128X1D => RAM128X1D (inverted pins: WCLK) (RAMD64E, RAMD64E, MUXF7, MUXF7, RAMD64E, RAMD64E): 2048 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+66 Infos, 44 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:27 ; elapsed = 00:03:34 . Memory (MB): peak = 1091.434 ; gain = 866.637
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'D:/Download/Year_3/SoC/Lab/Lab3/Lab3.runs/synth_1/Processor.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file Processor_utilization_synth.rpt -pb Processor_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.232 . Memory (MB): peak = 1091.434 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 12 17:10:51 2025...

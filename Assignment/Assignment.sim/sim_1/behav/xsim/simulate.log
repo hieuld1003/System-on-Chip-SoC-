@@ -1,0 +1,25 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+==================================================
+[                   0] Simulation Start. Resetting Processor...
+[               50000] Reset released. Processor running...
+[               95000] [WB Stage] Write Register: x2 = 0xfffffffc (-4)
+[              105000] [WB Stage] Write Register: x24 = 0x00000000 (0)
+[              115000] [WB Stage] Write Register: x8 = 0x00000001 (1)
+[              125000] [WB Stage] Write Register: x23 = 0x00000001 (1)
+[              135000] [WB Stage] Write Register: x25 = 0xff002000 (-16769024)
+[              145000] [WB Stage] Write Register: x18 = 0xff001000 (-16773120)
+[              155000] [WB Stage] Write Register: x20 = 0xffffffdd (-35)
+[              165000] [WB Stage] Write Register: x21 = 0x00000080 (128)
+[              175000] [WB Stage] Write Register: x19 = 0x00000001 (1)
+[              185000] [WB Stage] Write Register: x22 = 0xffffff81 (-127)
+[              295000] [WB Stage] Write Register: x15 = 0x00000000 (0)
+[              375000] [WB Stage] Write Register: x24 = 0x00000001 (1)
+[              425000] [WB Stage] Write Register: x8 = 0x00000002 (2)
+[              435000] [WB Stage] Write Register: x8 = 0x00000002 (2)
+[              575000] [WB Stage] Write Register: x15 = 0x00000000 (0)
+[              645000] [WB Stage] Write Register: x8 = 0x00000004 (4)
+[              655000] [WB Stage] Write Register: x8 = 0x00000004 (4)
+[              795000] [WB Stage] Write Register: x15 = 0x00000000 (0)
+[              865000] [WB Stage] Write Register: x8 = 0x00000008 (8)
+[              875000] [WB Stage] Write Register: x8 = 0x00000008 (8)

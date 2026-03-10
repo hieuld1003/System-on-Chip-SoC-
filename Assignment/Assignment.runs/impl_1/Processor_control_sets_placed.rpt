@@ -1,0 +1,363 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Fri Dec 12 14:35:07 2025
+| Host         : DESKTOP-U9O99AQ running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Processor_control_sets_placed.rpt
+| Design       : Processor
+| Device       : xc7z020
+--------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |   298 |
+| Unused register locations in slices containing registers |    22 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      8 |            1 |
+|    16+ |          297 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             150 |           44 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |            1798 |          408 |
+| Yes          | No                    | No                     |              28 |            9 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            2274 |          482 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------------+---------------------------------+------------------+----------------+
+|  Clock Signal  |             Enable Signal             |         Set/Reset Signal        | Slice Load Count | Bel Load Count |
++----------------+---------------------------------------+---------------------------------+------------------+----------------+
+|  clk_IBUF_BUFG |                                       | datapath/div_counter[3]_i_1_n_0 |                1 |              8 |
+|  clk_IBUF_BUFG | datapath/id_ex_funct7[6]_i_1_n_0      | datapath/id_ex_imm[11]          |                5 |             22 |
+|  clk_IBUF_BUFG | datapath/id_ex_funct7[6]_i_1_n_0      |                                 |                9 |             28 |
+|  clk_IBUF_BUFG | datapath/id_ex_funct7[6]_i_1_n_0      | datapath/id_ex_imm[31]_i_1_n_0  |                6 |             40 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_21         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_31         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_14         |                                 |                8 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[28][31]_i_1_n_0      | rst_IBUF                        |               18 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[31][31]_i_1_n_0      | rst_IBUF                        |                8 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[8][31]_i_1_n_0       | rst_IBUF                        |               28 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[9][31]_i_1_n_0       | rst_IBUF                        |               22 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[20][31]_i_1_n_0      | rst_IBUF                        |               16 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[18][31]_i_1_n_0      | rst_IBUF                        |               15 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[22][31]_i_1_n_0      | rst_IBUF                        |                6 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[19][31]_i_1_n_0      | rst_IBUF                        |               12 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[27][31]_i_1_n_0      | rst_IBUF                        |               14 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[3][31]_i_1_n_0       | rst_IBUF                        |               15 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[15][31]_i_1_n_0      | rst_IBUF                        |               10 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[5][31]_i_1_n_0       | rst_IBUF                        |               22 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[12][31]_i_1_n_0      | rst_IBUF                        |                8 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[6][31]_i_1_n_0       | rst_IBUF                        |               20 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[7][31]_i_1_n_0       | rst_IBUF                        |               24 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[17][31]_i_1_n_0      | rst_IBUF                        |               10 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[25][31]_i_1_n_0      | rst_IBUF                        |               11 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[21][31]_i_1_n_0      | rst_IBUF                        |                6 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[23][31]_i_1_n_0      | rst_IBUF                        |               14 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[10][31]_i_1_n_0      | rst_IBUF                        |                7 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[1][31]_i_1_n_0       | rst_IBUF                        |                8 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[24][31]_i_1_n_0      | rst_IBUF                        |               12 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[16][31]_i_1_n_0      | rst_IBUF                        |                8 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[13][31]_i_1_n_0      | rst_IBUF                        |               11 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[14][31]_i_1_n_0      | rst_IBUF                        |               13 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[26][31]_i_1_n_0      | rst_IBUF                        |               13 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[29][31]_i_1_n_0      | rst_IBUF                        |               11 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[2][31]_i_1_n_0       | rst_IBUF                        |               13 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[30][31]_i_1_n_0      | rst_IBUF                        |               18 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[4][31]_i_1_n_0       | rst_IBUF                        |               18 |             64 |
+|  clk_IBUF_BUFG | datapath/rf/regs[11][31]_i_1_n_0      | rst_IBUF                        |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_1          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_33         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_16         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG |                                       |                                 |               29 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_16         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_17         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_18         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_2          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_21         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_23         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_25         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_26         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_29         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_3          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_31         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_32         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_33         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_36         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_37         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_4          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_15         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_19         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_20         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_28         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_30         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_10         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_24         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_34         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_27         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_35         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_14         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_22         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_11         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_13         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_12         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_0          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_9          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_37        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_6         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_25        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_28        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_15        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_0         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_19        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_30        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_36        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_21        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_4         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_0  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_1  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_11 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_13 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_14 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_15 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_14        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_5         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_17 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_18 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_19 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_23        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_7         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_26        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_8         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_13        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_2  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_1         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_27        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_12        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_35        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_16 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_20 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_21 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_9          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_17        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_24        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_9         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_10 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_11        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_12 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_33        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_5          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_18        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_6          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_3         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_31        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_7          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_10        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_16        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_2         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_22        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_29        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_34        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[0]_8          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_20        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[17]_32        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_3  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_11        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_13        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_3         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_15        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_19        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_12        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_4         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_21        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_5         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_6         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_7         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_8         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_1         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_9         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_0         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_1         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_25        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_10        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_11        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_12        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_18        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_16        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_4  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_6  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_23        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_10        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_20        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_7  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_14        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_24        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_26        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_24 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_28        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_22 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_23 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_0         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_17        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_2         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_9  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_22        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_27        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_5  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_30        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_31        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_25 |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[19]_rep__1_8  |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_29        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_32        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_33        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_34        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_35        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_36        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[25]_37        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_18        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_22        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_19        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_20        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_4         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_25        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_7         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_24        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_6         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_21        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_17        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_2         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_23        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_8         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_5         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_15        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_13        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_14        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_3         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_9         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[28]_16        |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_4          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_7          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_12         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_16         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_8          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_0          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_19         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_22         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_9          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_10         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_13         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_15         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_18         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_20         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_21         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_14         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_2          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_1          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_17         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_23         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_11         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_24         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_25         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_3          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_5          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[4]_6          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_28         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_12         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_34         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_3          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_2          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_38         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_4          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_44         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_45         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_46         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_48         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_1          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_5          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_10         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_42         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_52         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_54         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_13         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_35         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_39         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_55         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_56         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_59         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_11         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_0          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_18         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_36         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_30         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_40         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_27         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_43         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_49         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_47         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_51         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_53         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_57         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_60         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_62         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_32         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_22         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_41         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_63         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_37         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_58         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_6          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_17         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_61         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_26         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_7          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_15         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_25         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_29         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_23         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_8          |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_19         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_24         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_50         |                                 |                8 |             64 |
+| ~clk_IBUF_BUFG | datapath/if_id_inst_reg[9]_20         |                                 |                8 |             64 |
+|  clk_IBUF_BUFG | datapath/if_id_inst[31]_i_2_n_0       | rst_IBUF                        |               12 |             76 |
+|  clk_IBUF_BUFG | datapath/if_id_inst[31]_i_2_n_0       | datapath/if_id_pc0              |               40 |            152 |
+|  clk_IBUF_BUFG |                                       |                                 |               25 |            158 |
+|  clk_IBUF_BUFG |                                       | datapath/id_ex_rd[4]_i_1_n_0    |               40 |            234 |
+|  clk_IBUF_BUFG |                                       | datapath/ex_mem_reg_write0      |               90 |            286 |
+|  clk_IBUF_BUFG |                                       | rst_IBUF                        |              277 |           1270 |
++----------------+---------------------------------------+---------------------------------+------------------+----------------+
+
+

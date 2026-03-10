@@ -1,0 +1,16 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+--------------------------------------------------
+Starting Simulation for Unsigned Divider
+--------------------------------------------------
+Case 1: 100 / 10 | Quot:         10 (Exp: 10), Rem:          0 (Exp: 0)
+--> PASSED!
+Case 2: 100 / 3  | Quot:         33 (Exp: 33), Rem:          1 (Exp: 1)
+--> PASSED!
+Case 3: Large / 16 | Quot: 0fffffff, Rem:          0
+Case 4: 10 / 20  | Quot:          0 (Exp: 0), Rem:         10 (Exp: 10)
+--> PASSED!
+Case 5: 50 / 0   | Quot: 4294967295 (Undefined behavior hardware)
+--------------------------------------------------
+Simulation Finished
+$finish called at time : 100 ns : File "D:/Download/Year_3/SoC/Lab/Lab1/divider/divider/divider.srcs/sim_1/new/divider_unsigned_tb.v" Line 67

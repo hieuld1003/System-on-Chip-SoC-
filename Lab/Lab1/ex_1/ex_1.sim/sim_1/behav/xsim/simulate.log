@@ -1,0 +1,10 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+T=0: B?t ??u Testbench. (1 tick = 1000 ns)
+T=100000: ?ã reset h? th?ng.
+T=100000: Nh? reset. Ch?y ? ch? ?? bình th??ng (Normal Mode).
+T=11100000: Hoàn thành 1 chu k? m?c ??nh (10 ticks).
+T=12100000: ?ã vào Set Mode (SW[0]=1).
+T=12100000: T?ng green_time_A lên 5.
+T=13250000: Gi?m green_time_B xu?ng 2.
+T=14300000: Thoát Set Mode. FSM reset v? A_GREEN.

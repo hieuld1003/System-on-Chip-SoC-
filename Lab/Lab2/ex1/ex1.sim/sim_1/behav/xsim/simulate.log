@@ -1,0 +1,40 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+---------------------------------------------------------
+B?t ??u Testbench cho 32-bit CLA (cla_tb.v)
+Time | C_in | A (hex)  | B (hex)  | Sum (hex)  | C_out
+---------------------------------------------------------
+   0ns |  0   | 00000000 | 00000000 | 00000000 |   0
+
+Test 1: 0 + 26, C_in = 0
+  50ns |  0   | 00000000 | 0000001a | 0000001a |   0
+
+Test 2: 15 + 26, C_in = 0
+ 100ns |  0   | 0000000f | 0000001a | 00000029 |   0
+
+Test 3: 15 + 26, C_in = 1
+ 150ns |  1   | 0000000f | 0000001a | 0000002a |   0
+
+Test 4: 15 + 1, C_in = 0 (Test carry trong gp4)
+ 200ns |  0   | 0000000f | 00000001 | 00000010 |   0
+
+Test 5: 0xFFFFFFFF + 1, C_in = 0 (Test Propagate)
+ 250ns |  0   | ffffffff | 00000001 | f0000000 |   1
+
+Test 6: 0xFFFFFFFF + 0, C_in = 1 (Test Propagate)
+ 300ns |  1   | ffffffff | 00000000 | f0000000 |   1
+
+Test 7: 0xFFFFFFFF + 0xFFFFFFFF, C_in = 0 (Test Generate)
+ 350ns |  0   | ffffffff | ffffffff | fffffffe |   1
+
+Test 8: 0xA5A5A5A5 + 0x5A5A5A5A, C_in = 0
+ 400ns |  0   | a5a5a5a5 | 5a5a5a5a | ffffffff |   0
+
+Test 9: 0xDEADBEEF + 0xCAFEBABE, C_in = 1
+ 450ns |  1   | deadbeef | cafebabe | a9ac79ae |   1
+
+Test 10: -1 + 1, C_in = 0
+ 500ns |  0   | ffffffff | 00000001 | f0000000 |   1
+
+Hoàn thành testbench.
+$finish called at time : 600 ns : File "D:/Download/Year_3/SoC/Lab/Lab2/ex1/ex1.srcs/sim_1/new/cla_tb.v" Line 121

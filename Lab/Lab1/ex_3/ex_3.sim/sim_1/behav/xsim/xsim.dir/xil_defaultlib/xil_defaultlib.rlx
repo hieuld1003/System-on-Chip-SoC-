@@ -1,0 +1,7 @@
+0.6
+2018.2
+Jun 14 2018
+20:41:02
+D:/Download/Year_3/SoC/Lab/Lab1/ex_3/ex_3.sim/sim_1/behav/xsim/glbl.v,1529022455,verilog,,,,glbl,,,,,,,,
+D:/Download/Year_3/SoC/Lab/Lab1/ex_3/ex_3.srcs/sim_1/new/ex3_tb.v,1763105537,verilog,,,,ex3_tb,,,,,,,,
+D:/Download/Year_3/SoC/Lab/Lab1/ex_3/ex_3.srcs/sources_1/new/ex3.v,1763105516,verilog,,D:/Download/Year_3/SoC/Lab/Lab1/ex_3/ex_3.srcs/sim_1/new/ex3_tb.v,,clock_divider_1s;ex3_top;uart_tx,,,,,,,,

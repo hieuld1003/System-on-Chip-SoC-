@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Assignment.srcs/sources_1/imports/Lab5/DividerUnsignedPipelined.v" \
+"../../../../Assignment.srcs/sources_1/imports/Lab5/cla.v" \
+"../../../../Assignment.srcs/sources_1/imports/Lab5/divu_1iter.v" \
+
+sv xil_defaultlib  \
+"../../../../Assignment.srcs/sources_1/imports/Lab5/DatapathPipelined.v" \
+"../../../../Assignment.srcs/sim_1/new/processor_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
